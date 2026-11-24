@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" fill="none">
+  <rect x="28" y="28" width="200" height="200" rx="40" fill="#0F172A" stroke="#38BDF8" stroke-width="6"/>
+  <circle cx="84" cy="88" r="22" fill="#1E293B" stroke="#38BDF8" stroke-width="5"/>
+  <circle cx="172" cy="88" r="22" fill="#1E293B" stroke="#A78BFA" stroke-width="5"/>
+  <circle cx="84" cy="168" r="22" fill="#1E293B" stroke="#34D399" stroke-width="5"/>
+  <circle cx="172" cy="168" r="22" fill="#1E293B" stroke="#FBBF24" stroke-width="5"/>
+  <path d="M106 88H150" stroke="#94A3B8" stroke-width="5" stroke-linecap="round"/>
+  <path d="M158 106L98 150" stroke="#94A3B8" stroke-width="5" stroke-linecap="round"/>
+  <path d="M106 168H150" stroke="#94A3B8" stroke-width="5" stroke-linecap="round"/>
+  <text x="84" y="93" text-anchor="middle" fill="#E2E8F0" font-family="monospace" font-size="14" font-weight="bold">BA</text>
+  <text x="172" y="93" text-anchor="middle" fill="#E2E8F0" font-family="monospace" font-size="14" font-weight="bold">PM</text>
+  <text x="84" y="173" text-anchor="middle" fill="#E2E8F0" font-family="monospace" font-size="13" font-weight="bold">DEV</text>
+  <text x="172" y="173" text-anchor="middle" fill="#E2E8F0" font-family="monospace" font-size="14" font-weight="bold">QA</text>
+</svg>

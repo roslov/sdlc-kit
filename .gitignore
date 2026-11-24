@@ -1,0 +1,9 @@
+# IDE metadata
+.idea/
+
+# Runtime per-repo ticket state (if /sdlc-init is tested locally)
+.agents/tickets/
+
+# Python cache
+__pycache__/
+*.py[cod]

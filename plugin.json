@@ -1,0 +1,25 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "sdlc-kit",
+  "displayName": "SDLC Team Kit",
+  "version": "1.0.0",
+  "description": "Gated multi-agent SDLC pipeline (BA, PM, Dev worktrees, QA verifier) with per-repo board initialization and workflow orchestration.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Run /sdlc-init to initialize .agents/tickets/board.json for this repository",
+    "Use ba-analyst to break down a new feature into .agents/tickets/backlog/ specs",
+    "Run scripts/sdlc_workflow.py from sdlc-kit in dry-run mode to verify the pipeline"
+  ],
+  "author": {
+    "name": "Engineering Team"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "sdlc",
+    "subagents",
+    "workflow",
+    "kanban",
+    "qa",
+    "worktree"
+  ]
+}

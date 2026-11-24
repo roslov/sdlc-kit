@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "project": {
+    "name": "{{PROJECT_NAME}}",
+    "commands": {
+      "test": "{{PROJECT_TEST_CMD}}",
+      "lint": "{{PROJECT_LINT_CMD}}",
+      "typecheck": "{{PROJECT_TYPECHECK_CMD}}"
+    },
+    "mcp_tracker": {
+      "enabled": false,
+      "server_name": "{{MCP_TRACKER_SERVER}}",
+      "project_key": "{{MCP_TRACKER_PROJECT_KEY}}"
+    }
+  },
+  "policy": {
+    "pipeline": [
+      "ba-analyst",
+      "pm-manager",
+      "dev-engineer",
+      "qa-verifier",
+      "pm-manager"
+    ],
+    "max_qa_retries": 2,
+    "require_git_worktree_for_dev": true
+  },
+  "columns": {
+    "backlog": [],
+    "in-progress": [],
+    "qa": [],
+    "done": []
+  },
+  "tickets": {}
+}
