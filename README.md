@@ -87,10 +87,10 @@ Use `/swarm` when tasks split across independent modules and workers coordinate 
 
 ```prompt
 /swarm Coordinate our SDLC roles on the board for "<feature goal>":
-1. Spawn `ba` (inherit workspace) to write non-overlapping ticket specs in `.agents/tickets/backlog/` and `@mention` `pm` with `[done]`.
-2. Spawn `pm` (inherit workspace) to initialize/update `.agents/tickets/board.json`, move ready tickets to `in-progress/`, and dispatch independent slices.
+1. Spawn `ba` (inherit workspace and session/Orchestrator model) to write non-overlapping ticket specs in `.agents/tickets/backlog/` and `@mention` `pm` with `[done]`.
+2. Spawn `pm` (inherit workspace and session/Orchestrator model) to initialize/update `.agents/tickets/board.json`, move ready tickets to `in-progress/`, and dispatch independent slices.
 3. Spawn one `dev-<slice>` worker per independent ticket using `workspace:"branch"` (or `"share"`), assigning exclusive file ownership and requiring commits on `ticket/<TICKET-ID>` before posting `@qa-verifier [done]` with its handoff JSON.
-4. Spawn `qa-verifier` (inherit workspace, read-only over source) to audit diffs and run tests for every `#seq` handoff, posting `@dev-<slice>` on `CHANGES_REQUESTED` (max 2 retries) or `@pm` on `APPROVED` so `pm` closes the ticket in `done/` and notifies `@coordinator [done]`.
+4. Spawn `qa-verifier` (inherit workspace and session/Orchestrator model, read-only over source) to audit diffs and run tests for every `#seq` handoff, posting `@dev-<slice>` on `CHANGES_REQUESTED` (max 2 retries) or `@pm` on `APPROVED` so `pm` closes the ticket in `done/` and notifies `@coordinator [done]`.
 ```
 
 - **`@mention` discipline**: Wake only the single next peer (`@qa-verifier check #6`); reference posts by `#seq`; merge verified branches before `swarm{action:"kill"}`; view live via `/swarm board` (`Alt+S`).
